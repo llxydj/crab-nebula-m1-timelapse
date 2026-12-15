@@ -1,0 +1,50 @@
+{
+  "01_1951_poss1_red": {
+    "label": "1951 POSS1 Red (Palomar 48\")",
+    "file": "01_1951_poss1_red.png",
+    "date": "1951-11-07T09:60:00",
+    "rms_px": 0.9275019507914958,
+    "rms_arcsec": 0.12521276335685194,
+    "stars": 159
+  },
+  "02_1992_poss2_blue": {
+    "label": "1992 POSS2 Blue (Palomar 48\")",
+    "file": "02_1992_poss2_blue.png",
+    "date": "1992-12-16T07:32:00",
+    "rms_px": 0.7908079212191698,
+    "rms_arcsec": 0.10675906936458793,
+    "stars": 368
+  },
+  "03_1998_poss2_ir": {
+    "label": "1998 POSS2 IR (Palomar 48\")",
+    "file": "03_1998_poss2_ir.png",
+    "date": "1998-01-27T03:10:00",
+    "rms_px": 0.7622854138659417,
+    "rms_arcsec": 0.10290853087190215,
+    "stars": 368
+  },
+  "04_2005_hubble": {
+    "label": "2005 Hubble WFPC2 (heic0515a)",
+    "file": "04_2005_hubble.png",
+    "date": "05_2005",
+    "rms_px": 0.3256856096565662,
+    "rms_arcsec": 0.04396755730363644,
+    "stars": 8
+  },
+  "05_2023_jwst_nircam": {
+    "label": "2023 JWST NIRCam+MIRI (weic2326a)",
+    "file": "05_2023_jwst_nircam.png",
+    "date": "07_2023",
+    "rms_px": 0.26850061926984115,
+    "rms_arcsec": 0.03624758360142856,
+    "stars": 16
+  },
+  "06_2024_jwst_miri": {
+    "label": "2024 JWST MIRI+NIRCam (weic2417a)",
+    "file": "06_2024_jwst_miri.png",
+    "date": "08_2024",
+    "rms_px": 0.5646824144065202,
+    "rms_arcsec": 0.07623212594488024,
+    "stars": 29
+  }
+}

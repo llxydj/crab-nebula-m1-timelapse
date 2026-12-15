@@ -1,0 +1,15 @@
+# Heavy archival raw data, intermediate aligned plates, and rendered video outputs
+assets_raw/
+aligned/*.png
+output/
+*.fits
+*.fit
+*.tif
+*.tiff
+*.mp4
+*.part
+preview_frames.png
+inspect_12.png
+__pycache__/
+*.pyc
+.DS_Store
