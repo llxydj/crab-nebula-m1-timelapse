@@ -54,6 +54,11 @@ Every plate is aligned onto a `3600 × 2400 px` North-Up (`0.0°` PA) gnomonic (
 - **Sliding 2-Plate RAM Cache:** Holds at most 2 aligned plates (`~52 MB`) in RAM and pipes raw `bgr24` frames directly to `ffmpeg` (`libx264 -threads 4 -preset superfast -crf 17 -pix_fmt yuv420p -movflags +faststart`).
 - **Cinema Telemetry HUD:** Cached Pillow monospace overlay rendering `YEAR | TELESCOPE | APERTURE | WAVELENGTH | FOV | ICRS J2000`.
 
+### Stage 3B — Nolan / Panavision 2.39:1 Cinema Cut (`03_render_nolan_cut.py`)
+Optional cinematic edit reusing the exact same Gaia-aligned plates (`28s @ 1080p60`):
+- **2.39:1 Panavision Scope Letterbox:** `1920 × 804` active cinema frame inside `1920 × 1080` with subtle 70mm optical radial vignette.
+- **Kinetic Speed-Ramping & Ignition Bloom:** Accelerates inward through `1951–1998` Palomar plates, leaps via a brief highlight bloom into `2005` Hubble, abruptly decelerates into weightless cosmic drift, and fades the HUD completely off for the final `2024` JWST MIRI pulsar-torus hold & logarithmic pull-back.
+
 ---
 
 ## Setup & Usage
@@ -75,9 +80,10 @@ pip install -r requirements.txt
 
 ### 3. Run the 3-Stage Pipeline
 ```bash
-python3 01_fetch_assets.py   # Downloads archival plates + Gaia DR3 catalog (~38 MB)
-python3 02_align_plates.py   # Solves homographies (<1 px RMS) & writes M1_Alignment_Audit.png
-python3 03_render_motion.py  # Renders 1920x1080 @ 60.00 fps MP4 (~4 min on Android ARM64)
+python3 01_fetch_assets.py       # Downloads archival plates + Gaia DR3 catalog (~38 MB)
+python3 02_align_plates.py       # Solves homographies (<1 px RMS) & writes M1_Alignment_Audit.png
+python3 03_render_motion.py      # Renders 1920x1080 @ 60.00 fps scientific master (~4 min)
+python3 03_render_nolan_cut.py   # Optional: renders 2.39:1 Panavision speed-ramped cinema cut (~3.5 min)
 ```
 
 Outputs are written to `/sdcard/Download` / `/storage/emulated/0/Download` when running in Termux, or `./output/` on desktop systems.
